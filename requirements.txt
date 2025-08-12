@@ -1,0 +1,7 @@
+uiautomation
+Pillow
+pywin32
+psutil
+pyperclip
+
+requests~=2.32.3
